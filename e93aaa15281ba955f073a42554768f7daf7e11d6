@@ -34,6 +34,23 @@
       "parentUuid": "5eb76a58_5209a8a9",
       "revId": "e93aaa15281ba955f073a42554768f7daf7e11d6",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f0cd3963_acb8c8f5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-12-16T01:49:37Z",
+      "side": 1,
+      "message": "I\u0027m fine with this, but shouldn\u0027t we be pulling from MotorolaMobility since it offers git history?",
+      "revId": "e93aaa15281ba955f073a42554768f7daf7e11d6",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
