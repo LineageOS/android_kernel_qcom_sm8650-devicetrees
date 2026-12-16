@@ -16,6 +16,24 @@
       "message": "After building with this my upgrade failed and is saying my data is corrupt, I was testing device side changes as well as kernel changes for FP6. Let me rebuild w/o the device side changes and try again. I shouldn\u0027t have to wipe data",
       "revId": "e93aaa15281ba955f073a42554768f7daf7e11d6",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a0823b4_68e44aea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-12-16T01:08:42Z",
+      "side": 1,
+      "message": "I think I found the issue, I forgot that the device I\u0027m testing the latest 17 update...forgot to apply it, so vbmeta index was different. Rebuilding now and will update my votes afterwards",
+      "parentUuid": "5eb76a58_5209a8a9",
+      "revId": "e93aaa15281ba955f073a42554768f7daf7e11d6",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
