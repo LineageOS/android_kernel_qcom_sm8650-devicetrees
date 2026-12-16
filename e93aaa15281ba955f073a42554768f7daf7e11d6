@@ -51,6 +51,24 @@
       "message": "I\u0027m fine with this, but shouldn\u0027t we be pulling from MotorolaMobility since it offers git history?",
       "revId": "e93aaa15281ba955f073a42554768f7daf7e11d6",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fb5d7fed_b7461165",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-12-16T02:07:25Z",
+      "side": 1,
+      "message": "Last time I updated dts here, there was no motorola tag with new enough history. Last update is from FP6 android 16 update, which is squashed commits from the ODM.",
+      "parentUuid": "f0cd3963_acb8c8f5",
+      "revId": "e93aaa15281ba955f073a42554768f7daf7e11d6",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
